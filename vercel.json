@@ -3,6 +3,10 @@
     {
       "source": "/api/wordle/:path*",
       "destination": "https://www.nytimes.com/svc/wordle/v2/:path*"
+    },
+    {
+      "source": "/api/dictionary/:path*",
+      "destination": "https://api.dictionaryapi.dev/api/v2/entries/en/:path*"
     }
   ]
 }

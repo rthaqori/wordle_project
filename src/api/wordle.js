@@ -15,10 +15,13 @@ import { WORD_LENGTH } from "../lib/constants";
  * VITE_WORDLE_API_URL points somewhere else (e.g. your own proxy/rewrite).
  */
 const NYT_BASE_URL = "https://www.nytimes.com/svc/wordle/v2";
-const BASE_URL = (
-  import.meta.env.VITE_WORDLE_API_URL ||
-  (import.meta.env.DEV ? "/api/wordle" : NYT_BASE_URL)
-).replace(/\/+$/, "");
+// const BASE_URL = (
+//   import.meta.env.VITE_WORDLE_API_URL ||
+//   (import.meta.env.DEV ? "/api/wordle" : NYT_BASE_URL)
+// ).replace(/\/+$/, "");
+
+const BASE_URL = (import.meta.env.VITE_WORDLE_API_URL || "/api/wordle") // Forces both local and production to use the proxy
+  .replace(/\/+$/, "");
 
 const DICTIONARY_URL = "https://api.dictionaryapi.dev/api/v2/entries/en";
 
