@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/wordle/:path*",
+      "destination": "https://www.nytimes.com/svc/wordle/v2/:path*"
+    }
+  ]
+}
